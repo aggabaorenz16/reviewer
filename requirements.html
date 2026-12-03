@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Requirements | ReviewMate</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="data/questions.js"></script>
+  <script src="assets/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RM</span>
+      <span class="brand-text">ReviewMate<small>Unofficial practice site</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">&#9776;</button>
+    <nav class="nav">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="quiz.html">Take a Quiz</a>
+      <a class="" href="reviewer.html">Study Notes</a>
+      <a class="" href="neuro.html">Neuro Exam</a>
+      <a class="" href="cse.html">Civil Service</a>
+      <a class="" href="napolcom.html">NAPOLCOM</a>
+      <a class="active" href="requirements.html">Requirements</a>
+      <a class="" href="scores.html">My Scores</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<h1>BJMP Jail Officer I: Requirements & Process</h1>
+<p class="muted">Based on RA 9263 (as amended) and RA 11549. Each recruitment cycle can differ, so always check the latest official BJMP recruitment announcement before applying.</p>
+
+<div class="grid grid-2">
+  <div class="panel">
+    <h2>✅ General Qualifications</h2>
+    <ul class="list">
+      <li>Citizen of the Philippines</li>
+      <li>Of good moral character</li>
+      <li><strong>Age:</strong> 21 to 30 years old</li>
+      <li><strong>Height:</strong> at least <strong>1.57 m</strong> (male) / <strong>1.52 m</strong> (female) under RA 11549</li>
+      <li><strong>Weight:</strong> within the acceptable range for height, age and sex</li>
+      <li><strong>Education:</strong> bachelor's degree from a recognized school</li>
+      <li><strong>Eligibility:</strong> appropriate civil service eligibility</li>
+      <li>Passed the psychiatric/psychological, drug and physical tests</li>
+      <li>No pending criminal or administrative case</li>
+      <li>Not dishonorably discharged from military service or dismissed for cause from any government office</li>
+      <li>Not convicted by final judgment of an offense involving moral turpitude</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h2>📁 Documents Checklist</h2>
+    <p class="muted">Tick each item as you prepare it. Your progress is saved in this browser.</p>
+    <ul class="checklist" id="checklist">
+              <li><label><input type="checkbox" data-id="doc0"> PSA Birth Certificate</label></li>
+              <li><label><input type="checkbox" data-id="doc1"> Transcript of Records and Diploma (bachelor&#039;s degree)</label></li>
+              <li><label><input type="checkbox" data-id="doc2"> Certificate of Eligibility / Report of Rating (e.g., CSC Professional, RA 1080, PD 907, or other accepted eligibility)</label></li>
+              <li><label><input type="checkbox" data-id="doc3"> NBI Clearance (valid)</label></li>
+              <li><label><input type="checkbox" data-id="doc4"> Police Clearance</label></li>
+              <li><label><input type="checkbox" data-id="doc5"> Barangay Clearance</label></li>
+              <li><label><input type="checkbox" data-id="doc6"> Court Clearances (RTC and MTC/MeTC of your place of residence)</label></li>
+              <li><label><input type="checkbox" data-id="doc7"> Prosecutor&#039;s Clearance</label></li>
+              <li><label><input type="checkbox" data-id="doc8"> Personal Data Sheet (CSC Form 212), with 2x2 ID photo</label></li>
+              <li><label><input type="checkbox" data-id="doc9"> Recent 2x2 and passport-size ID photos (white background)</label></li>
+              <li><label><input type="checkbox" data-id="doc10"> Valid government-issued IDs (photocopies)</label></li>
+              <li><label><input type="checkbox" data-id="doc11"> PSA Marriage Certificate (if married)</label></li>
+              <li><label><input type="checkbox" data-id="doc12"> Medical / dental certificate and drug test result (if required at filing)</label></li>
+          </ul>
+    <div class="progress"><div id="doc-progress"></div></div>
+    <p class="muted" id="doc-count"></p>
+  </div>
+</div>
+
+<h2 class="section-title" id="process">🪜 Recruitment Process (typical flow)</h2>
+<ol class="steps">
+  <li><strong>Filing of application</strong><span>Submit your documents to the BJMP Regional Office or through the online portal when recruitment is open.</span></li>
+  <li><strong>Initial screening</strong><span>Your documents, age, height and weight are checked.</span></li>
+  <li><strong>Written / aptitude exam</strong><span>Some cycles include a written exam. Use this site's mock exams to prepare.</span></li>
+  <li><strong>Physical Agility Test (PAT)</strong><span>Push-ups, sit-ups, running and similar fitness tests.</span></li>
+  <li><strong>Neuro-Psychiatric Examination (NPE)</strong><span>Written psychological tests plus an interview. <a href="neuro.html">See the NPE guide and practice →</a></span></li>
+  <li><strong>Medical, dental and drug test</strong><span>A complete physical and laboratory exam plus a drug test.</span></li>
+  <li><strong>Background / character investigation</strong><span>Your records and reputation in your community are checked.</span></li>
+  <li><strong>Final Committee Interview</strong><span>A panel interview by the screening committee.</span></li>
+  <li><strong>Oath-taking and appointment</strong><span>Appointment as Jail Officer I (JO1).</span></li>
+  <li><strong>Mandatory training</strong><span>Recruit and orientation training before regular duty.</span></li>
+</ol>
+
+<div class="grid grid-2">
+  <div class="panel" id="pat">
+    <h2>🏃 Physical Agility Test: How to Prepare</h2>
+    <ul class="list">
+      <li>Train for <strong>push-ups</strong> and <strong>sit-ups</strong> (usually timed, often 1 minute each).</li>
+      <li>Build endurance for a timed <strong>run</strong> (commonly 3 km or longer).</li>
+      <li>Practice <strong>sprints</strong> for short-distance timed runs.</li>
+      <li>Start training 2–3 months early and increase intensity gradually.</li>
+      <li>Hydrate, sleep well and eat properly in the days before the test.</li>
+      <li>Exact events and passing standards depend on the recruitment cycle, so ask for the current standards when you apply.</li>
+    </ul>
+  </div>
+  <div class="panel" id="tips">
+    <h2>💡 Exam & Interview Tips</h2>
+    <ul class="list">
+      <li>Bring valid IDs, black ballpens, a pencil and your exam permit or notice.</li>
+      <li>Arrive early, in neat attire (often white shirt and dark pants; follow the instructions given).</li>
+      <li>Answer the easy questions first, then go back to the hard ones.</li>
+      <li>In the NPE, answer honestly and consistently. Don't try to "game" it.</li>
+      <li>In the interview, know BJMP's mandate, the basics of RA 6975 and RA 9263, and why you want to serve.</li>
+      <li>Review the <a href="reviewer.html">Study Notes</a> and take a <a href="quiz.html">Mock Exam</a> daily.</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const key = 'bjmp_checklist';
+    const saved = JSON.parse(localStorage.getItem(key) || '{}');
+    const boxes = document.querySelectorAll('#checklist input');
+    function update() {
+      const done = [...boxes].filter(b => b.checked).length;
+      document.getElementById('doc-progress').style.width = (done / boxes.length * 100) + '%';
+      document.getElementById('doc-count').textContent = `${done} of ${boxes.length} documents ready`;
+    }
+    boxes.forEach(b => {
+      b.checked = !!saved[b.dataset.id];
+      b.addEventListener('change', () => { saved[b.dataset.id] = b.checked; localStorage.setItem(key, JSON.stringify(saved)); update(); });
+    });
+    update();
+  })();
+</script>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <p><strong>Disclaimer:</strong> This is an independent study and practice website. It is <em>not</em> affiliated with or endorsed by the Bureau of Jail Management and Penology. Questions are for practice only and do not come from the actual exam. Requirements and procedures can change, so always check the latest official BJMP recruitment announcements.</p>
+    <p class="muted">&copy; <span data-year>2026</span> ReviewMate &middot; Made for aspiring Jail Officers</p>
+  </div>
+</footer>
+</body>
+</html>

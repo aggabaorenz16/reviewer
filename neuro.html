@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neuro-Psychiatric Exam | ReviewMate</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="data/questions.js"></script>
+  <script src="assets/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RM</span>
+      <span class="brand-text">ReviewMate<small>Unofficial practice site</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">&#9776;</button>
+    <nav class="nav">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="quiz.html">Take a Quiz</a>
+      <a class="" href="reviewer.html">Study Notes</a>
+      <a class="active" href="neuro.html">Neuro Exam</a>
+      <a class="" href="cse.html">Civil Service</a>
+      <a class="" href="napolcom.html">NAPOLCOM</a>
+      <a class="" href="requirements.html">Requirements</a>
+      <a class="" href="scores.html">My Scores</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<h1>🧠 Neuro-Psychiatric Exam (NPE) Guide</h1>
+<p class="muted">The NPE checks whether an applicant is mentally and emotionally fit to be a Jail Officer. It is usually given by accredited psychologists and psychiatrists. The exact tests used depend on the testing provider.</p>
+
+<div class="grid grid-2">
+  <div class="panel">
+    <h2>What the NPE usually includes</h2>
+    <table class="table">
+      <tbody>
+        <tr><td><strong>1. Mental ability / IQ test</strong></td><td>Timed multiple-choice items: number and letter series, analogies, coding, abstract patterns and logic.</td></tr>
+        <tr><td><strong>2. Personality inventory</strong></td><td>Hundreds of statements answered True/False or Agree/Disagree about your feelings, habits and attitudes.</td></tr>
+        <tr><td><strong>3. Projective / drawing tests</strong></td><td>For example, Draw-a-Person or House-Tree-Person, sometimes with a short story or sentence-completion task.</td></tr>
+        <tr><td><strong>4. Clinical interview</strong></td><td>A one-on-one talk with a psychologist or psychiatrist about your background, behavior and motivation.</td></tr>
+      </tbody>
+    </table>
+    <div class="center" style="margin-top:14px">
+      <a class="btn btn-gold" href="quiz.html?cat=neuro&mode=study">Practice IQ items (Study mode)</a>
+      <a class="btn btn-ghost" href="quiz.html?cat=neuro&mode=exam&timer=1">Timed IQ test</a>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>✅ Do's and ❌ Don'ts</h2>
+    <ul class="list">
+      <li>✅ Get a full night's sleep and eat breakfast. Fatigue lowers your IQ score.</li>
+      <li>✅ Read the instructions carefully, and watch the time on the IQ test.</li>
+      <li>✅ On the personality test, <strong>answer honestly and consistently</strong>. Many items repeat in different words to check your consistency.</li>
+      <li>✅ Bring the pencils, eraser, ballpen and ID they ask for.</li>
+      <li>✅ In the interview, be calm, polite and truthful, and keep eye contact.</li>
+      <li>❌ Don't try to look "perfect". Answering yes to "I have never told a lie" can be flagged as faking good.</li>
+      <li>❌ Don't take alcohol or sleeping pills the night before.</li>
+      <li>❌ Don't leave items blank unless you're told to.</li>
+      <li>❌ Don't contradict yourself between the written test and the interview.</li>
+    </ul>
+  </div>
+</div>
+
+<h2 class="section-title">✏️ Drawing Tests: What to Know</h2>
+<div class="grid grid-3">
+  <div class="tile"><strong>Draw-a-Person</strong><span>Draw a complete person: head to feet, face, hands and clothing. Use a reasonable size, not tiny in a corner.</span></div>
+  <div class="tile"><strong>House-Tree-Person</strong><span>Draw each object completely and naturally. Take your time and don't rush or scribble.</span></div>
+  <div class="tile"><strong>General tips</strong><span>Use the paper well, draw with steady lines, and erase only when needed. Be ready to explain your drawing.</span></div>
+</div>
+
+<h2 class="section-title">🎤 Interview Practice</h2>
+<div class="panel">
+  <p class="muted">Practice answering out loud or type your answer. Aim for 1–2 minutes per answer. Be honest and specific.</p>
+  <div class="interview-q" id="iq">Click "New question" to start.</div>
+  <textarea id="ians" rows="5" placeholder="Type your answer here (optional, not saved)…"></textarea>
+  <div class="quiz-nav">
+    <span class="timer" id="itimer">0:00</span>
+    <div>
+      <button class="btn btn-ghost" id="istop">Reset timer</button>
+      <button class="btn btn-gold" id="inext">New question</button>
+    </div>
+  </div>
+  <p class="muted" id="icount"></p>
+</div>
+
+<div class="panel">
+  <h2>Good answers usually show…</h2>
+  <ul class="list">
+    <li><strong>Motivation to serve</strong>, not only salary or job security</li>
+    <li><strong>Integrity:</strong> you refuse bribes and report wrongdoing</li>
+    <li><strong>Self-control:</strong> you stay calm when provoked and respect the rights of PDL</li>
+    <li><strong>Stable relationships</strong> and healthy ways to cope with stress</li>
+    <li><strong>Self-awareness:</strong> you admit a real weakness and say how you are improving</li>
+  </ul>
+</div>
+
+<script>
+  (function () {
+    const qs = ["Tell me about yourself.","Why do you want to become a Jail Officer?","What do you know about the BJMP and its mandate?","Describe your family. How do you get along with them?","How do you handle stress or pressure?","What would you do if a fellow officer offered you money to let contraband into the jail?","What would you do if a PDL insulted or provoked you?","What are your strengths and weaknesses?","Have you ever been in a fight or had trouble with the law?","How do you handle criticism from a superior?","What do you do in your free time?","Do you drink alcohol, smoke or gamble? How often?","Describe a difficult situation you faced and how you handled it.","Where do you see yourself in five years?","How would you treat PDL who are accused of very serious crimes?","What will you do if your assignment is far from your family?","Have you ever felt very sad or hopeless for a long time? How did you cope?","What does integrity mean to you?"];
+    let order = [], idx = -1, sec = 0, tid = null;
+    const $ = id => document.getElementById(id);
+    const fmt = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+    function startTimer() {
+      clearInterval(tid); sec = 0; $('itimer').textContent = '0:00';
+      tid = setInterval(() => { sec++; $('itimer').textContent = fmt(sec); $('itimer').classList.toggle('low', sec > 120); }, 1000);
+    }
+    $('inext').onclick = () => {
+      if (idx < 0 || idx >= order.length - 1) { order = qs.map((_, i) => i).sort(() => Math.random() - .5); idx = -1; }
+      idx++;
+      $('iq').textContent = qs[order[idx]];
+      $('ians').value = '';
+      $('icount').textContent = `Question ${idx + 1} of ${qs.length}`;
+      startTimer();
+    };
+    $('istop').onclick = startTimer;
+  })();
+</script>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <p><strong>Disclaimer:</strong> This is an independent study and practice website. It is <em>not</em> affiliated with or endorsed by the Bureau of Jail Management and Penology. Questions are for practice only and do not come from the actual exam. Requirements and procedures can change, so always check the latest official BJMP recruitment announcements.</p>
+    <p class="muted">&copy; <span data-year>2026</span> ReviewMate &middot; Made for aspiring Jail Officers</p>
+  </div>
+</footer>
+</body>
+</html>

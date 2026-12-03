@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | ReviewMate</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="data/questions.js"></script>
+  <script src="assets/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RM</span>
+      <span class="brand-text">ReviewMate<small>Unofficial practice site</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">&#9776;</button>
+    <nav class="nav">
+      <a class="active" href="index.html">Home</a>
+      <a class="" href="quiz.html">Take a Quiz</a>
+      <a class="" href="reviewer.html">Study Notes</a>
+      <a class="" href="neuro.html">Neuro Exam</a>
+      <a class="" href="cse.html">Civil Service</a>
+      <a class="" href="napolcom.html">NAPOLCOM</a>
+      <a class="" href="requirements.html">Requirements</a>
+      <a class="" href="scores.html">My Scores</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<section class="hero">
+  <div>
+    <h1>Pass your BJMP Exam with confidence</h1>
+    <p>Practice quizzes, a full mock exam, study notes and a complete checklist of requirements for aspiring <strong>Jail Officer I</strong> applicants.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="quiz.html?cat=all&n=50&mode=exam&timer=1">Start Full Mock Exam</a>
+      <a class="btn btn-outline" href="requirements.html">View Requirements</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><span data-count="questions"></span>Practice questions</div>
+    <div class="stat"><span data-count="subjects"></span>Exam subjects</div>
+    <div class="stat"><span id="best-score">—</span>Your best score</div>
+  </div>
+</section>
+
+<h2 class="section-title">Civil Service & NAPOLCOM Exams</h2>
+<div class="grid grid-3">
+  <a class="tile" href="quiz.html?cat=napolcom&n=50&mode=exam&timer=1"><strong>🚓 NAPOLCOM PNP Entrance Mock</strong><span>PNP laws, ranks, policing, special laws and reasoning. Passing: 70%.</span></a>
+  <a class="tile" href="napolcom.html"><strong>📗 NAPOLCOM Guide</strong><span>Who can take it, old vs new PNP ranks, must-know facts and tips.</span></a>
+  <a class="tile" href="quiz.html?cat=cse-pro&n=50&mode=exam&timer=1"><strong>🏛️ CSE Professional Mock</strong><span>Verbal, Analytical, Numerical and General Information. Passing: 80%.</span></a>
+  <a class="tile" href="quiz.html?cat=cse-sub&n=50&mode=exam&timer=1"><strong>🗂️ CSE Sub-Professional Mock</strong><span>Verbal, Clerical, Numerical and General Information. Passing: 80%.</span></a>
+  <a class="tile" href="cse.html"><strong>📘 CSE Guide</strong><span>Coverage, who can apply, requirements, tips and practice by CSE subject.</span></a>
+</div>
+
+<h2 class="section-title">BJMP practice by subject</h2>
+<div class="grid" data-cards="bjmp">
+  </div>
+
+<h2 class="section-title">Everything you need</h2>
+<div class="grid grid-3">
+  <a class="tile" href="requirements.html"><strong>📋 Qualifications & Documents</strong><span>Age, height, education, eligibility, plus a checklist you can tick off.</span></a>
+  <a class="tile" href="requirements.html#process"><strong>🪜 Recruitment Process</strong><span>From filing your application to oath-taking and training.</span></a>
+  <a class="tile" href="reviewer.html"><strong>📚 Study Notes</strong><span>Key laws, ranks, penalties and penology pioneers on one page.</span></a>
+  <a class="tile" href="requirements.html#pat"><strong>🏃 Physical Agility Test</strong><span>What to train for and tips to prepare.</span></a>
+  <a class="tile" href="neuro.html"><strong>🧠 Neuro-Psychiatric Exam</strong><span>IQ practice, personality-test tips, drawing tests and interview practice.</span></a>
+  <a class="tile" href="requirements.html#tips"><strong>💡 Exam-Day Tips</strong><span>What to bring and how to manage your time.</span></a>
+  <a class="tile" href="scores.html"><strong>📈 My Scores</strong><span>Track your progress across practice sessions.</span></a>
+</div>
+
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <p><strong>Disclaimer:</strong> This is an independent study and practice website. It is <em>not</em> affiliated with or endorsed by the Bureau of Jail Management and Penology. Questions are for practice only and do not come from the actual exam. Requirements and procedures can change, so always check the latest official BJMP recruitment announcements.</p>
+    <p class="muted">&copy; <span data-year>2026</span> ReviewMate &middot; Made for aspiring Jail Officers</p>
+  </div>
+</footer>
+</body>
+</html>

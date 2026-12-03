@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Scores | ReviewMate</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="data/questions.js"></script>
+  <script src="assets/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RM</span>
+      <span class="brand-text">ReviewMate<small>Unofficial practice site</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">&#9776;</button>
+    <nav class="nav">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="quiz.html">Take a Quiz</a>
+      <a class="" href="reviewer.html">Study Notes</a>
+      <a class="" href="neuro.html">Neuro Exam</a>
+      <a class="" href="cse.html">Civil Service</a>
+      <a class="" href="napolcom.html">NAPOLCOM</a>
+      <a class="" href="requirements.html">Requirements</a>
+      <a class="active" href="scores.html">My Scores</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<h1>My Scores</h1>
+<p class="muted">Your results are saved in this browser only.</p>
+
+<div class="grid grid-3" id="summary"></div>
+<div class="panel" id="history"></div>
+<p class="center"><button class="btn btn-ghost" id="clear">Clear history</button></p>
+
+<script>
+  (function () {
+    const h = JSON.parse(localStorage.getItem('bjmp_scores') || '[]');
+    const box = document.getElementById('history');
+    if (!h.length) {
+      box.innerHTML = '<p>No quizzes taken yet. <a href="quiz.html">Take your first quiz →</a></p>';
+      document.getElementById('clear').style.display = 'none';
+      return;
+    }
+    const avg = Math.round(h.reduce((s, x) => s + x.pct, 0) / h.length);
+    const best = Math.max(...h.map(x => x.pct));
+    document.getElementById('summary').innerHTML = `
+      <div class="tile"><strong>${h.length}</strong><span>Quizzes taken</span></div>
+      <div class="tile"><strong>${avg}%</strong><span>Average score</span></div>
+      <div class="tile"><strong>${best}%</strong><span>Best score</span></div>`;
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    box.innerHTML = `<table class="table"><thead><tr><th>Date</th><th>Quiz</th><th>Mode</th><th>Score</th><th>Time</th></tr></thead><tbody>
+      ${h.map(x => `<tr>
+        <td>${new Date(x.date).toLocaleString()}</td>
+        <td>${esc(x.title)}${x.violations ? `<span class="warn-pill">${x.autoSubmitted ? "⛔ auto-submitted" : "⚠ " + x.violations + " warning" + (x.violations > 1 ? "s" : "")}</span>` : ""}</td>
+        <td>${x.mode === 'exam' ? 'Exam' : 'Study'}</td>
+        <td><span class="pill ${x.pct >= (x.pass || 70) ? 'good' : 'weak'}">${x.correct}/${x.total} (${x.pct}%)</span></td>
+        <td>${Math.floor(x.time / 60)}m ${x.time % 60}s</td></tr>`).join('')}
+    </tbody></table>`;
+    document.getElementById('clear').onclick = () => {
+      if (confirm('Clear all saved scores?')) { localStorage.removeItem('bjmp_scores'); location.reload(); }
+    };
+  })();
+</script>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <p><strong>Disclaimer:</strong> This is an independent study and practice website. It is <em>not</em> affiliated with or endorsed by the Bureau of Jail Management and Penology. Questions are for practice only and do not come from the actual exam. Requirements and procedures can change, so always check the latest official BJMP recruitment announcements.</p>
+    <p class="muted">&copy; <span data-year>2026</span> ReviewMate &middot; Made for aspiring Jail Officers</p>
+  </div>
+</footer>
+</body>
+</html>

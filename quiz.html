@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Take a Quiz | ReviewMate</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="data/questions.js"></script>
+  <script src="assets/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RM</span>
+      <span class="brand-text">ReviewMate<small>Unofficial practice site</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">&#9776;</button>
+    <nav class="nav">
+      <a class="" href="index.html">Home</a>
+      <a class="active" href="quiz.html">Take a Quiz</a>
+      <a class="" href="reviewer.html">Study Notes</a>
+      <a class="" href="neuro.html">Neuro Exam</a>
+      <a class="" href="cse.html">Civil Service</a>
+      <a class="" href="napolcom.html">NAPOLCOM</a>
+      <a class="" href="requirements.html">Requirements</a>
+      <a class="" href="scores.html">My Scores</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <div id="quiz-setup">
+    <h1>Take a Quiz</h1>
+    <p class="muted">Choose a subject and mode. <strong>Study mode</strong> shows the answer and explanation right after each question. <strong>Exam mode</strong> shows your score only at the end, like the real exam.</p>
+
+    <form class="panel setup" method="get" action="quiz.html">
+      <label>Subject
+        <select name="cat" id="cat-select">
+          <optgroup label="Mock exams">
+            <option value="all">📝 BJMP Full Mock Exam</option>
+            <option value="napolcom">🚓 NAPOLCOM PNP Entrance Mock Exam</option>
+            <option value="cse-pro">🏛️ CSE Professional Mock Exam</option>
+            <option value="cse-sub">🗂️ CSE Sub-Professional Mock Exam</option>
+          </optgroup>
+          <optgroup label="BJMP subjects" data-group="bjmp"></optgroup>
+          <optgroup label="NAPOLCOM subjects" data-group="napolcom"></optgroup>
+          <optgroup label="Civil Service Exam subjects" data-group="cse"></optgroup>
+        </select>
+      </label>
+      <label>Number of questions
+        <select name="n">
+          <option value="10">10</option>
+          <option value="20" selected>20</option>
+          <option value="50">50</option>
+          <option value="0">All available</option>
+        </select>
+      </label>
+      <label>Mode
+        <select name="mode">
+          <option value="study">Study mode (instant feedback)</option>
+          <option value="exam">Exam mode (score at the end)</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" name="timer" value="1"> Timed (1 minute per question)</label>
+      <button class="btn btn-gold" type="submit">Start Quiz</button>
+    </form>
+  </div>
+
+  <div id="quiz-app" class="quiz">
+    <noscript><p class="panel">Please enable JavaScript to take the quiz.</p></noscript>
+  </div>
+  <script src="assets/quiz.js"></script>
+</main>
+<footer class="footer">
+  <div class="container">
+    <p><strong>Disclaimer:</strong> This is an independent study and practice website. It is <em>not</em> affiliated with or endorsed by the Bureau of Jail Management and Penology. Questions are for practice only and do not come from the actual exam. Requirements and procedures can change, so always check the latest official BJMP recruitment announcements.</p>
+    <p class="muted">&copy; <span data-year>2026</span> ReviewMate &middot; Made for aspiring Jail Officers</p>
+  </div>
+</footer>
+</body>
+</html>
